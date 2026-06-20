@@ -1,0 +1,8 @@
+streamlit
+pandas
+pdfplumber
+openpyxl
+python-bcb
+pyarrow
+google-api-python-client
+google-auth

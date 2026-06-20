@@ -1,0 +1,13 @@
+# Dados sensíveis de clientes — nunca versionar
+data/posicoes.parquet
+data/fluxos.parquet
+data/extratos/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Streamlit
+.streamlit/secrets.toml
