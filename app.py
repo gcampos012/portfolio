@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 
+from src.auth import proteger
 from src.dados import clientes_disponiveis, carregar_posicoes
 from src.relatorio import kpis, evolucao_mensal, composicao_por_classe, posicoes_individuais
 
@@ -9,6 +10,8 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded",
 )
+
+proteger()
 
 # ---------------------------------------------------------------------------
 # Sidebar

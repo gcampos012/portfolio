@@ -1,10 +1,12 @@
 import streamlit as st
 import pandas as pd
 
+from src.auth import proteger
 from src.extrator_santander import processar_pdf_bytes
 from src.dados import adicionar_posicoes, adicionar_fluxos, clientes_disponiveis
 
 st.set_page_config(page_title="Importar PDF", layout="wide")
+proteger()
 st.title("Importar Extrato PDF — Santander")
 
 # ---------------------------------------------------------------------------

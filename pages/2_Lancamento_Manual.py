@@ -2,9 +2,11 @@ import streamlit as st
 import pandas as pd
 from datetime import date
 
+from src.auth import proteger
 from src.dados import adicionar_posicoes, adicionar_fluxos, clientes_disponiveis
 
 st.set_page_config(page_title="Lançamento Manual", layout="wide")
+proteger()
 st.title("Lançamento Manual de Posições")
 
 CLASSES = [
